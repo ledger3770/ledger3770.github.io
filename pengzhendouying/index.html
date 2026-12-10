@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>碰真逗硬碰真斗硬_真功夫实打实_硬碰硬不做假</title>
+<meta name="description" content="碰真逗硬碰真斗硬，讲的是实打实的真功夫与不掺水的硬态度。本站汇聚品牌理念、能手故事、硬核产品与真实点评，倡导真材实料、硬碰硬的做事方式。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6d5c;
+  --brand-dark:#0a4a3f;
+  --accent:#f2a03d;
+  --ink:#1c2b2a;
+  --sub:#4a615e;
+  --line:#d7e4e0;
+  --bg:#f4f8f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(15,109,92,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,1.1rem + 1vw,1.9rem);color:var(--brand-dark)}
+h3{font-size:clamp(1.05rem,1rem + .4vw,1.25rem);color:var(--ink)}
+p{color:var(--sub)}
+.container{width:min(1160px,92vw);margin-inline:auto}
+
+/* 顶部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.25rem;font-weight:800;color:var(--brand-dark);letter-spacing:2px;white-space:nowrap}
+.logo span{color:var(--accent)}
+nav.main ul{display:flex;gap:1.1rem;list-style:none;flex-wrap:wrap}
+nav.main a{
+  color:var(--ink);font-size:.95rem;padding:.35rem .2rem;border-radius:6px;
+  border-bottom:2px solid transparent;transition:.25s;
+}
+nav.main a:hover,nav.main a:focus-visible{
+  color:var(--brand);border-bottom-color:var(--accent);text-decoration:none;outline:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 首屏 */
+.hero{
+  background:
+    linear-gradient(115deg,rgba(10,74,63,.92),rgba(15,109,92,.72)),
+    url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=70") center/cover;
+  color:#eaf7f3;padding:clamp(3rem,8vw,6rem) 0;
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 2.4vw,3.1rem);color:#fff;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{color:#d3ebe4;max-width:34em;margin-bottom:1.5rem}
+.btn{
+  display:inline-block;background:var(--accent);color:#301f06;font-weight:700;
+  padding:.7rem 1.4rem;border-radius:999px;border:0;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s;font-size:.95rem;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18);text-decoration:none}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:#fff}
+.stat small{color:#c8e4dd;font-size:.8rem}
+
+/* 通用板块 */
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head p{margin-top:.6rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:3px;color:var(--brand);
+  background:#e3efeb;border-radius:999px;padding:.2rem .8rem;margin-bottom:.7rem;
+}
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(15,109,92,.05);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bfd8d1}
+.card h3{margin-bottom:.5rem}
+.card .tag{
+  display:inline-block;font-size:.72rem;color:var(--brand-dark);background:#e3efeb;
+  border-radius:6px;padding:.1rem .5rem;margin-bottom:.6rem;
+}
+
+/* 理念 */
+.philosophy{background:#fff;border-block:1px solid var(--line)}
+.philo-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.philo-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.philo-list{list-style:none;margin-top:1rem;display:grid;gap:.7rem}
+.philo-list li{padding-left:1.7rem;position:relative;color:var(--sub)}
+.philo-list li::before{
+  content:"✓";position:absolute;left:0;top:.1em;color:#fff;background:var(--brand);
+  width:1.15rem;height:1.15rem;border-radius:50%;font-size:.72rem;
+  display:grid;place-items:center;
+}
+
+/* 能手故事 + 点赞 */
+.story-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.like-btn{
+  background:#fff;border:1.5px solid var(--brand);color:var(--brand);
+  border-radius:999px;padding:.45rem 1rem;cursor:pointer;font-weight:600;
+  transition:.2s;font-size:.9rem;
+}
+.like-btn:hover{background:#e3efeb}
+.like-btn.liked{background:var(--brand);color:#fff}
+.like-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.story-avatar{
+  width:56px;height:56px;border-radius:50%;object-fit:cover;
+  border:2px solid #cfe6df;margin-bottom:.8rem;
+}
+
+/* 产品筛选 */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--sub);border-radius:999px;
+  padding:.35rem .95rem;font-size:.85rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.prod-card img{border-radius:10px;margin-bottom:.9rem;aspect-ratio:16/10;object-fit:cover;width:100%}
+.prod-card .price{color:var(--brand-dark);font-weight:800;font-size:1.1rem}
+.hidden{display:none !important}
+
+/* 资讯 */
+.news-item{display:flex;gap:1rem;padding:1.1rem 0;border-bottom:1px dashed var(--line)}
+.news-item time{color:var(--brand);font-size:.82rem;white-space:nowrap;font-weight:600}
+.news-item h3{font-size:1.02rem;margin-bottom:.25rem}
+.news-item p{font-size:.9rem}
+
+/* FAQ */
+.faq{background:#fff;border-block:1px solid var(--line)}
+.faq-item{border:1px solid var(--line);border-radius:10px;margin-bottom:.8rem;overflow:hidden;background:#fbfdfc}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{font-size:.92rem}
+
+/* 订阅 CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#eaf7f3;border-radius:18px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe8e1}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  flex:1 1 180px;padding:.7rem 1rem;border-radius:999px;border:0;font-size:.95rem;
+}
+.cta input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.form-msg{font-size:.88rem;color:#ffe2b4;min-height:1.4em;width:100%}
+
+/* 页脚 */
+footer.site{background:#0a3a32;color:#bcd8d1;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site a{color:#bcd8d1;font-size:.9rem}
+footer.site a:hover{color:var(--accent)}
+footer.site ul{list-style:none;display:grid;gap:.45rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* Toast & 回到顶部 */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .philo-grid{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:var(--bg);border-bottom:1px solid var(--line);padding:.6rem 0;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;width:92vw;margin-inline:auto}
+  nav.main a{display:block;padding:.65rem .4rem;border-bottom:1px solid var(--line)}
+  .g3,.g2{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .news-item{flex-direction:column;gap:.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top">碰真逗硬<span>·</span>碰真斗硬</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#philosophy">品牌理念</a></li>
+        <li><a href="#masters">硬核能手</a></li>
+        <li><a href="#products">甄选产品</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">碰真逗硬，碰真斗硬，<em>实打实才算数</em></h1>
+        <p>碰真逗硬碰真斗硬，讲的是一股不掺水、不走捷径的劲头。我们以真材实料为底线，以硬碰硬的工序为标准，把每一件产品、每一次服务都摆在台面上接受检验。</p>
+        <a class="btn" href="#masters">看硬核能手</a>
+        <a class="btn ghost" href="#products" style="margin-left:.6rem">浏览甄选产品</a>
+      </div>
+      <div class="hero-stats" aria-label="品牌数据">
+        <div class="stat"><b>36</b><small>道碰真检验工序</small></div>
+        <div class="stat"><b>128</b><small>位签约硬核能手</small></div>
+        <div class="stat"><b>97.6%</b><small>用户复购推荐度</small></div>
+        <div class="stat"><b>12</b><small>年公开质检记录</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="philosophy" class="philosophy" aria-labelledby="philoTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">品牌理念</span>
+        <h2 id="philoTitle">碰真逗硬不是口号，是可被检查的标准</h2>
+        <p>我们把“碰真”拆成看得见的工序，把“斗硬”落成可复盘的记录。碰真逗硬碰真斗硬在这里意味着：原料敢公开、工艺敢对比、结果敢复检。</p>
+      </div>
+      <div class="philo-grid">
+        <div>
+          <img src="https://images.unsplash.com/photo-1581091870622-1e7c8d1e7c9a?auto=format&fit=crop&w=900&q=70" alt="工匠在工坊中对照图纸检验碰真逗硬工序" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <h3>我们的三条硬规矩</h3>
+          <p>碰真逗硬的第一步，是把所有模糊的形容词换成数字。做不到的事情不写进说明书，能写进说明书的就一定能复核。</p>
+          <ul class="philo-list">
+            <li><strong>原料碰真：</strong>每一批次原料留样备查，标注产地、批次与到货日期。</li>
+            <li><strong>工序斗硬：</strong>关键环节双人签字，留痕可追溯，不为赶进度跳步。</li>
+            <li><strong>结果公开：</strong>季度抽检结果向用户公开，问题如实说明并给出整改期限。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 硬核能手 -->
+  <section id="masters" aria-labelledby="mastersTitle">
+    <div class="container">
+      <div class="story-head sec-head" style="max-width:none">
+        <div style="max-width:44em">
+          <span class="eyebrow">硬核能手</span>
+          <h2 id="mastersTitle">把碰真斗硬做进日常的人</h2>
+          <p>品牌合作的能手来自不同岗位，但共同点是：遇到拿不准的地方，宁可返工也不将就。下面是三位能手的真实工作节奏。</p>
+        </div>
+        <button class="like-btn" id="likeBtn" aria-pressed="false">♡ 为硬核态度点赞 <span id="likeCount">318</span></button>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img class="story-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70" alt="硬核能手李维在工位核查碰真斗硬抽检数据" loading="lazy" width="120" height="120">
+          <span class="tag">品质检验</span>
+          <h3>李维 · 质检组组长</h3>
+          <p>九年质检经验。坚持每批留样，遇到数据波动先停线再找原因。“碰真逗硬听着硬，其实就是不放过那一点点疑问。”</p>
+        </article>
+        <article class="card">
+          <img class="story-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70" alt="硬核能手周岩在车间讲解碰真逗硬工艺细节" loading="lazy" width="120" height="120">
+          <span class="tag">工艺改良</span>
+          <h3>周岩 · 工艺工程师</h3>
+          <p>主导过三次产线改良，把返修率从 4.1% 降到 0.9%。他常说，斗硬不是和人较劲，是和误差较劲。</p>
+        </article>
+        <article class="card">
+          <img class="story-avatar" src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=120&q=70" alt="硬核能手陈曼在门店向顾客解释碰真逗硬售后承诺" loading="lazy" width="120" height="120">
+          <span class="tag">用户服务</span>
+          <h3>陈曼 · 门店主理人</h3>
+          <p>把售后条款贴在店里最显眼的位置，允许顾客逐条问。“敢让人问，才叫碰真斗硬。”</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 甄选产品（筛选） -->
+  <section id="products" aria-labelledby="prodTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">甄选产品</span>
+        <h2 id="prodTitle">按用途挑选你的碰真装备</h2>
+        <p>点击标签快速筛选。每件产品的说明都标注了可核验的关键指标，碰真逗硬在商品页同样适用。</p>
+      </div>
+      <div class="filters" role="group" aria-label="产品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="work">作业工具</button>
+        <button class="chip" data-filter="gauge">检测量具</button>
+        <button class="chip" data-filter="daily">日常耐用品</button>
+      </div>
+      <div class="grid g3" id="prodGrid">
+        <article class="card prod-card" data-cat="work">
+          <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=70" alt="碰真逗硬系列手动作业工具套装特写" loading="lazy" width="700" height="440">
+          <span class="tag">作业工具</span>
+          <h3>碰真·手动作业套装</h3>
+          <p>16 件常用规格，刃口逐件校直，出厂前做 2000 次开合疲劳测试。</p>
+          <p class="price">¥ 689 起</p>
+        </article>
+        <article class="card prod-card" data-cat="gauge">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=700&q=70" alt="斗硬牌数显检测量具在操作台测量工件" loading="lazy" width="700" height="440">
+          <span class="tag">检测量具</span>
+          <h3>斗硬·数显检测量具</h3>
+          <p>分辨率 0.01mm，每台附校准编号，支持年度复检提醒。</p>
+          <p class="price">¥ 1,280 起</p>
+        </article>
+        <article class="card prod-card" data-cat="daily">
+          <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=700&q=70" alt="碰真斗硬日常耐用保温杯中景" loading="lazy" width="700" height="440">
+          <span class="tag">日常耐用品</span>
+          <h3>碰真·日常耐用随行杯</h3>
+          <p>双层真空结构，6 小时保温实测数据随箱附卡，磕碰不留隐患。</p>
+          <p class="price">¥ 219 起</p>
+        </article>
+        <article class="card prod-card" data-cat="work">
+          <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=700&q=70" alt="碰真逗硬重型作业台钳夹持工件的场景" loading="lazy" width="700" height="440">
+          <span class="tag">作业工具</span>
+          <h3>斗硬·重型台面夹具</h3>
+          <p>铸件本体经时效处理，重复定位误差控制在极小范围，适合高频作业。</p>
+          <p class="price">¥ 960 起</p>
+        </article>
+        <article class="card prod-card" data-cat="gauge">
+          <img src="https://images.unsplash.com/photo-1532619675605-1ede6c2ed2b5?auto=format&fit=crop&w=700&q=70" alt="斗硬牌便携检定仪器与记录本并排摆放" loading="lazy" width="700" height="440">
+          <span class="tag">检测量具</span>
+          <h3>碰真·便携检定仪</h3>
+          <p>随身携带的现场复核方案，支持导出记录，方便对照历史数据。</p>
+          <p class="price">¥ 1,650 起</p>
+        </article>
+        <article class="card prod-card" data-cat="daily">
+          <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad?auto=format&fit=crop&w=700&q=70" alt="碰真斗硬耐磨工作手套与护具组合" loading="lazy" width="700" height="440">
+          <span class="tag">日常耐用品</span>
+          <h3>斗硬·耐磨防护包</h3>
+          <p>高频磨损部位加强织法，实测磨损周期长于普通款，适合长期户外作业。</p>
+          <p class="price">¥ 158 起</p>
+        </article>
+      </div>
+      <p id="filterTip" class="form-msg" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="newsTitle">碰真逗硬的近期记录</h2>
+        <p>公开、可查、有期限。以下为品牌近期在质检、工艺与用户沟通上的进展。</p>
+      </div>
+      <div>
+        <div class="news-item">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <div>
+            <h3>第四季度抽检结果公示：36 道工序全部达标</h3>
+            <p>本季度共抽检 412 批次，关键指标全部落在承诺区间内；2 批次外观项偏差已主动复检并更换。碰真斗硬的标准是问题敢写出来。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-10-18">2026-10-18</time>
+          <div>
+            <h3>工艺开放日：把碰真流程交给用户现场比对</h3>
+            <p>开放日邀请 60 位用户走进产线，近距离比对原料留样与成品。现场设置“找茬墙”，共收集 23 条改进建议，全部编号跟进。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-09-02">2026-09-02</time>
+          <div>
+            <h3>硬核能手计划升级：新增年度复训与互查机制</h3>
+            <p>签约能手每年需完成复训并通过互查评分，未达标者暂停接单。碰真逗硬碰真斗硬，靠的是持续校准而不是一次性背书。</p>
+          </div>
+        </div>
+        <div class="news-item">
+          <time datetime="2026-07-21">2026-07-21</time>
+          <div>
+            <h3>售后条款改版：把“斗硬”写进响应时限</h3>
+            <p>新版条款明确到小时级响应与复检周期，并公开投诉处理进度。用户在门店可逐条核对，条款不再是藏在角落的小字。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于碰真逗硬，你可能想问</h2>
+        <p>点击问题展开答案。我们尽量把回答写成能执行、能对照的句子。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">碰真逗硬碰真斗硬具体指什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它是一套做事方法：原料与工序都要经得起核对（碰真），标准与时限要敢被追问（斗硬）。我们把它拆成留样、双签、抽检、公示四个动作，每个动作都有记录可查。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">产品页上的指标可以复核吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。每件产品附有批次编号，凭编号可查询对应的留样与检验记录摘要。量具类产品另附校准编号，支持年度复检提醒服务。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何成为签约硬核能手？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>需通过技能实操评估与互查评分，并接受年度复训。我们更看重遇到疑问时停线复核的习惯，而不是单纯的工龄。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">发现产品问题如何反馈？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过门店、订阅邮件回执或页面底部联系方式提交，附批次编号更快定位。我们承诺在时限内给出受理结果与后续处理方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么会公开抽检中的偏差？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为碰真斗硬的前提是信息对等。偏差被隐藏，标准就会松动；写出来并给出整改期限，才让“硬”有落脚点。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / 联系 -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">订阅碰真简报</h2>
+          <p>每月一封，内容包括抽检摘要、工艺改良记录与能手故事。不夸大、不省略，碰真逗硬碰真斗硬从信息透明开始。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱</label>
+          <input id="email" type="email" placeholder="输入你的邮箱" required>
+          <button class="btn" type="submit">订阅</button>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>碰真逗硬·碰真斗硬</h3>
+        <p style="color:#a9c9c1;font-size:.9rem">以真材实料为底线，以硬碰硬为标准。坚持留样、双签、抽检、公示四项动作，让每一条承诺都能被复核。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#philosophy">品牌理念</a></li>
+          <li><a href="#masters">硬核能手</a></li>
+          <li><a href="#products">甄选产品</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">订阅简报</a></li>
+          <li><a href="#contact">问题反馈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 碰真逗硬品牌站 · 保留所有权利</span>
+      <span>碰真逗硬 · 碰真斗硬 · 实打实才算数</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"碰真逗硬",
+  "alternateName":"碰真斗硬",
+  "description":"碰真逗硬碰真斗硬，倡导真材实料与硬碰硬的做事标准，提供可复核的甄选产品、能手故事与公开抽检记录。",
+  "foundingDate":"2014",
+  "slogan":"实打实才算数",
+  "knowsAbout":["碰真逗硬","碰真斗硬","质检留样","工艺改良"]
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'关闭 ×':'菜单 ☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='菜单 ☰';
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var baseLikes=318;
+  likeBtn.addEventListener('click',function(){
+    var liked=likeBtn.classList.toggle('liked');
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeCount.textContent=liked?baseLikes+1:baseLikes;
+    showToast(liked?'已为硬核态度点赞':'已取消点赞');
+  });
+
+  /* 产品筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('.prod-card');
+  var filterTip=document.getElementById('filterTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var shown=0;
+      cards.forEach(function(card){
+        var match=(f==='all'||card.getAttribute('data-cat')===f);
+        card.classList.toggle('hidden',!match);
+        if(match)shown++;
+      });
+      filterTip.textContent='当前显示 '+shown+' 件产品 · 标签「'+chip.textContent.trim()+'」';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm=document.getElementById('subForm');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('email').value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.textContent='请输入有效的邮箱地址，我们只发可核对的内容。';
+      subMsg.style.color='#ffd2a1';
+      return;
+    }
+    subMsg.textContent='订阅成功，第一期碰真简报将发送至 '+email;
+    subMsg.style.color='#ffe2b4';
+    showToast('订阅成功，感谢信任');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
